@@ -1140,6 +1140,7 @@ label {
 }
 
 input {
+  color: #fff;
   background-color: #3e3e3e;
   border: none;
   border-radius: 25px;
@@ -1153,11 +1154,12 @@ input:focus {
 
 textarea {
   resize: none;
+  color: #fff;
   background-color: #3e3e3e;
   border: none;
   border-radius: 25px;
   height: 200px;
-  padding: 10px;
+  padding: 20px;
 }
 
 textarea:focus {
