@@ -1027,6 +1027,7 @@ input {
   border: none;
   padding: 10px;
   border-radius: 25px;
+  color: white;
 }
 
 input:focus {
@@ -1037,10 +1038,11 @@ input:focus {
 textarea {
   background-color: rgb(62, 62, 62);
   border: none;
-  padding: 10px;
+  padding: 20px;
   border-radius: 25px;
   height: 200px;
   resize: none;
+  color: white;
 }
 
 textarea:focus {
