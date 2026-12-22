@@ -1,0 +1,91 @@
+.mobile{
+    background-color:#FFF;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+    padding-top: 15px;
+
+    &__logo{
+        color: #000;
+        font-size: 30px;
+        font-family: "Tangerine";
+    }
+
+    &__close{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        border: none;
+        position: absolute;
+        top: 15px;
+        right: 20px;
+    }
+
+    &__icon{
+        width: 30px;
+        height: 30px;
+        fill: #000;
+    }
+
+    &__list{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-top: 60px;
+    }
+
+    &__link{
+        color: #000;
+        font-size: 25px;
+        font-family: "Roboto";
+        position: relative;
+        &::after {
+      content: '';
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: #000;
+      border-radius: 10px;
+      position: absolute;
+      left: 0;
+      bottom: -20px;
+      opacity: 0;
+      transition-property: opacity;
+      transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+      transition-duration: 300ms;
+    }
+    &:hover::after {
+      display: block;
+      opacity: 1;
+    }
+    }
+
+    &__items{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 60px;
+    }
+
+    &__instagram{
+        width: 40px;
+        height: 40px;
+        fill: #000;
+    }
+    &__telegram{
+        width: 40px;
+        height: 40px;
+        fill: #000;
+        transition-property: fill;
+        transition-duration: 250ms;
+        transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+        &:hover{
+         fill: #1C93D3;
+        }
+    }
+}

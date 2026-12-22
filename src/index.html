@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mykola Sadlii</title>
+    <link rel="shortcut icon" href="./public/favicon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./scss/main.css" />
+  </head>
+
+  <body>
+    <canvas id="particles"></canvas>
+    <header class="header">
+      <div class="container header__box">
+        <a href="#" class="header__logo">Mykola Sadlii</a>
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="#about" class="header__link">About me</a>
+          </li>
+          <li class="header__item">
+            <a href="#skills" class="header__link">Skills</a>
+          </li>
+          <li class="header__item">
+            <a href="#recent" class="header__link">Recent Projects</a>
+          </li>
+          <li class="header__item">
+            <a href="#contact" class="header__link">Contact</a>
+          </li>
+        </ul>
+        <button type="button" class="header__burger">
+          <svg class="header__icon">
+            <use href="./img/menu.svg"></use>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile is-hidden">
+        <div class="container">
+          <a href="#" class="mobile__logo">Mykola Sadlii</a>
+          <button class="mobile__close" type="button">
+            <svg class="mobile__icon">
+              <use href="./img/cross.svg"></use>
+            </svg>
+          </button>
+          <ul class="mobile__list">
+            <li class="mobile__item">
+              <a class="mobile__link" href="#about">About me</a>
+            </li>
+            <li class="mobile__item">
+              <a class="mobile__link" href="#skills">Skills</a>
+            </li>
+            <li class="mobile__item">
+              <a class="mobile__link" href="#recent">Recent Projects</a>
+            </li>
+            <li class="mobile__item">
+              <a href="#contact" class="mobile__link">Contact</a>
+            </li>
+          </ul>
+          <ul class="mobile__items">
+            <li class="mobile__elem">
+              <a
+                href="https://www.instagram.com/mykolasadlii/"
+                target="_blank"
+                class="mobile__socials"
+              >
+                <svg class="mobile__instagram">
+                  <use href="./img/instagram.svg"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="mobile__elem">
+              <a
+                href="https://t.me/msadlii25"
+                target="_blank"
+                class="mobile__socials"
+              >
+                <svg class="mobile__telegram">
+                  <use href="./img/telegram.svg"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title animate__animated animate__backInDown">
+            Hello, I am Mykola and I am a Frontend Dev
+          </h1>
+          <p class="hero__desc animate__animated animate__backInDown">and welcome to my portfolio</p>
+          <div class="hero__box">
+            <a href="#about" class="hero__link">See more </a>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about" data-aos="fade-up">
+        <div class="container about__box">
+          <div class="about__text">
+            <h2 class="about__title">About me</h2>
+            <p class="about__desc">
+              My name is Mykola Sadlii, a beginner Frontend Developer passionate
+              about building modern, user-friendly websites. I work with HTML,
+              CSS, and JavaScript, and I’m expanding my skills in responsive
+              design, APIs, and Python scripting. I enjoy turning Figma designs
+              into fully functional websites.
+            </p>
+          </div>
+          <div class="about__orbit-container" data-aos="flip-up">
+            <div class="about__center-icon">
+              <svg class="about__icon">
+                <use href="./img/code.svg"></use>
+              </svg>
+            </div>
+
+            <div class="orbit orbit-1">
+              <div class="logo">
+                <svg class="icon-html">
+                  <use href="./img/html5.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-sass">
+                  <use href="./img/sass.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-js">
+                  <use href="./img/javascript.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-python">
+                  <use href="./img/python.svg"></use>
+                </svg>
+              </div>
+            </div>
+            <div class="orbit orbit-2">
+              <div class="logo">
+                <svg class="icon-vite">
+                  <use href="./img/vite.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-trello">
+                  <use href="./img/trello.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-figma">
+                  <use href="./img/figma.svg"></use>
+                </svg>
+              </div>
+              <div class="logo">
+                <svg class="icon-github">
+                  <use href="./img/github.svg"></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="skills" id="skills" data-aos="fade-up">
+        <div class="container">
+          <h2 class="skills__title">Skills</h2>
+          <ul class="skills__list"  data-aos="flip-up">
+            <li class="skills__item">
+              <h2 class="skills__name">Tech Skills</h2>
+              <div class="skills__box">
+                <h3 class="skills__heading">HTML</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-html"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">CSS/SCSS</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-scss"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">JavaScript</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-js"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Python</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-python"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">React</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-react"></div>
+                </div>
+              </div>
+            </li>
+            <li class="skills__item">
+              <h2 class="skills__name">Tools</h2>
+              <div class="skills__box">
+                <h3 class="skills__heading">Bootstrap</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-bootstrap"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Vite</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-vite"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">GitHub</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-gh"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Figma</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-figma"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">NPM</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-npm"></div>
+                </div>
+              </div>
+            </li>
+            <li class="skills__item">
+              <h2 class="skills__name">Soft Skills</h2>
+              <div class="skills__box">
+                <h3 class="skills__heading">Problem-Solving</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-ps"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Communication</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-comms"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Teamwork</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-tw"></div>
+                </div>
+              </div>
+              <div class="skills__box">
+                <h3 class="skills__heading">Leadership & Planning</h3>
+                <div class="skills__progress">
+                  <div class="skills__bar skills__bar-leadership"></div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="recent" id="recent" data-aos="fade-up">
+        <div class="container">
+          <h2 class="recent__title">Recent Projects</h2>
+          <ul class="recent__list">
+            <li class="recent__item" data-aos="flip-up">
+              <img src="./img/minimal.jpeg" alt="minimal" class="recent__img" />
+              <div class="recent__box">
+                <div class="recent__wrap">
+                  <h2 class="recent__name">Minimal</h2>
+                  <p class="recent__desc">
+                    Modern and minimalist furniture for you
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  data-modal="minimal"
+                  class="recent__btn"
+                  id="minimal"
+                >
+                  <img class="recent__icon" src="./img/arrow-right.svg" alt="cross">
+                </button>
+              </div>
+            </li>
+            <li class="recent__item" data-aos="flip-up">
+              <img
+                src="./img/roomcraft.jpeg"
+                alt="Room Craft"
+                class="recent__img"
+              />
+              <div class="recent__box">
+                <div class="recent__wrap">
+                  <h2 class="recent__name">Room Craft</h2>
+                  <p class="recent__desc">
+                    Design Your Dream Space with RoomCraft
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  data-modal="roomcraft"
+                  class="recent__btn"
+                  id="roomcraft"
+                >
+                  <img class="recent__icon" src="./img/arrow-right.svg" alt="cross">
+                </button>
+              </div>
+            </li>
+            <li class="recent__item" data-aos="flip-up">
+              <img
+                src="./img/barbershop.jpeg"
+                alt="barbershop"
+                class="recent__img"
+              />
+              <div class="recent__box">
+                <div class="recent__wrap">
+                  <h2 class="recent__name">Barbershop</h2>
+                  <p class="recent__desc">A hair salon for men in Kyiv</p>
+                </div>
+                <button
+                  type="button"
+                  data-modal="barbershop"
+                  class="recent__btn"
+                  id="barbershop"
+                >
+                  <img class="recent__icon" src="./img/arrow-right.svg" alt="cross">
+                </button>
+              </div>
+            </li>
+            <li class="recent__item aos-init aos-animate" data-aos="flip-up">
+              <img
+                src="./img/smoothie-zone.jpeg"
+                alt="Smoothie.Zone"
+                class="recent__img"
+              />
+              <div class="recent__box">
+                <div class="recent__wrap">
+                  <h2 class="recent__name">Smoothie.Zone</h2>
+                  <p class="recent__desc">
+                    Here we have a range of refreshing and delicious smoothies.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  data-modal="smoothie-zone"
+                  class="recent__btn"
+                  id="smoothie-zone"
+                >
+                  <img class="recent__icon" src="./img/arrow-right.svg" alt="cross">
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <div class="backdrop is-hidden" data-modal="minimal">
+          <div class="modal">
+            <button type="button" class="modal__btn">
+              <img class="modal__cross" src="./img/cross.svg" alt="cross">
+            </button>
+            <h2 class="modal__title">MINIMAL</h2>
+            <div class="modal__more">
+              <div class="modal__video">
+                <video width="525" height="300" controls>
+                  <source src="./video/minimal.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="modal__info">
+                <p class="modal__text">
+                  A mockup for a modern, minimalist furniture brand. It presents
+                  the brand as selling clean, stylish furniture with a focus on
+                  simplicity and elegance. The site highlights their products,
+                  bestsellers, customer reviews, and contact info, giving
+                  visitors an idea of what the brand offers and how to engage
+                  with it. It’s more of a portfolio/demo of a furniture
+                  e-commerce landing page rather than a real store.
+                </p>
+
+                <ul class="modal__list">
+                  <li class="modal__item">
+                    <a
+                      href="https://github.com/MykolaSadl25/minimal"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <svg class="modal__icon">
+                        <use href="./img/github.svg"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="modal__item">
+                    <a
+                      href="https://mykolasadl25.github.io/minimal/"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                     <img src="./img/world.svg" alt="icon" class="modal__icon">
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="backdrop is-hidden" data-modal="roomcraft">
+          <div class="modal">
+            <button type="button" class="modal__btn">
+              <img class="modal__cross" src="./img/cross.svg" alt="cross">
+            </button>
+            <h2 class="modal__title">RoomCraft</h2>
+            <div class="modal__more">
+              <div class="modal__video">
+                <video width="525" height="300" controls>
+                  <source src="./video/roomcraft.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="modal__info">
+                <p class="modal__text">
+                  RoomCraft site is a simple, stylized
+                  landing page for an interior design tool or planner. It
+                  presents RoomCraft as a platform where people can design and
+                  plan their dream spaces — with features like an easy‑to‑use
+                  planner, the ability to drag and drop furniture, save and
+                  share designs, and even preview layouts with AR‑style visuals.
+                </p>
+
+                <ul class="modal__list">
+                  <li class="modal__item">
+                    <a
+                      href="https://github.com/MykolaSadl25/Game-of-teens_RoomCraft"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <svg class="modal__icon">
+                        <use href="./img/github.svg"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="modal__item">
+                    <a
+                      href="https://mykolasadl25.github.io/Game-of-teens_RoomCraft/"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <img src="./img/world.svg" alt="icon" class="modal__icon">
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="backdrop is-hidden" data-modal="barbershop">
+          <div class="modal">
+            <button type="button" class="modal__btn">
+              <img class="modal__cross" src="./img/cross.svg" alt="cross">
+            </button>
+            <h2 class="modal__title">Barbershop</h2>
+            <div class="modal__more">
+              <div class="modal__video">
+                <video width="525" height="300" controls>
+                  <source src="./video/barbershop.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="modal__info">
+                <p class="modal__text">
+                  The BarberShop website is a clean, modern landing page for a
+                  men’s barbershop. It highlights the services offered, barber
+                  profiles, pricing, and contact information, all organized in a
+                  simple and professional layout that’s easy to navigate.
+                </p>
+
+                <ul class="modal__list">
+                  <li class="modal__item">
+                    <a
+                      href="https://github.com/MykolaSadl25/BarberShop"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <svg class="modal__icon">
+                        <use href="./img/github.svg"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="modal__item">
+                    <a
+                      href="https://mykolasadl25.github.io/BarberShop/"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <img src="./img/world.svg" alt="icon" class="modal__icon">
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="backdrop is-hidden" data-modal="smoothie-zone">
+          <div class="modal">
+            <button type="button" class="modal__btn">
+              <img class="modal__cross" src="./img/cross.svg" alt="cross">
+            </button>
+            <h2 class="modal__title">Smoothie.Zone</h2>
+            <div class="modal__more">
+              <div class="modal__video">
+                <video width="525" height="300" controls>
+                  <source src="./video/smoothie.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="modal__info">
+                <p class="modal__text">
+                  The Smoothie.zone is a bright, friendly
+                  landing page for a smoothie and juice store that promotes a
+                  variety of refreshing drinks made from fresh fruit and natural
+                  ingredients. It welcomes visitors with an introduction to the
+                  store, highlights best‑selling smoothies, lists menu items
+                  (like Strawberry Banana and Raspberry Banana blends with
+                  prices), and showcases customer reviews praising the quality
+                  and service. The design focuses on presenting the product
+                  offerings, benefits (like high‑quality ingredients and fast
+                  delivery), and contact information in a simple, appetizing
+                  layout that feels like a healthy drink shop’s homepage.
+                </p>
+
+                <ul class="modal__list">
+                  <li class="modal__item">
+                    <a
+                      href="https://github.com/MykolaSadl25/smoothie.zone"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <svg class="modal__icon">
+                        <use href="./img/github.svg"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="modal__item">
+                    <a
+                      href="https://mykolasadl25.github.io/smoothie.zone/"
+                      target="_blank"
+                      class="modal__link"
+                    >
+                      <img src="./img/world.svg" alt="icon" class="modal__icon">
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="contact__title">Contact me</h2>
+            <div class="contact__one">
+                <p class="contact__text">You can get in contact with me through my social media</p>
+            <ul class="contact__list">
+                <li class="contact__item">
+                    <a href="https://www.instagram.com/mykolasadlii/" class="contact__link">
+                      <svg class="contact__instagram" viewBox="0 0 32 32">
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                              <stop offset="0%" stop-color="#feda75"/>
+                              <stop offset="50%" stop-color="#d62976"/>
+                              <stop offset="100%" stop-color="#4f5bd5"/>
+                            </linearGradient>
+                        </defs>
+                        <path fill="url(#gradient)" d="M16 2.881c4.275 0 4.781 0.019 6.462 0.094 1.563 0.069 2.406 0.331 2.969 0.55 0.744 0.288 1.281 0.638 1.837 1.194 0.563 0.563 0.906 1.094 1.2 1.838 0.219 0.563 0.481 1.412 0.55 2.969 0.075 1.688 0.094 2.194 0.094 6.463s-0.019 4.781-0.094 6.463c-0.069 1.563-0.331 2.406-0.55 2.969-0.288 0.744-0.637 1.281-1.194 1.837-0.563 0.563-1.094 0.906-1.837 1.2-0.563 0.219-1.413 0.481-2.969 0.55-1.688 0.075-2.194 0.094-6.463 0.094s-4.781-0.019-6.463-0.094c-1.563-0.069-2.406-0.331-2.969-0.55-0.744-0.288-1.281-0.637-1.838-1.194-0.563-0.563-0.906-1.094-1.2-1.837-0.219-0.563-0.481-1.413-0.55-2.969-0.075-1.688-0.094-2.194-0.094-6.463s0.019-4.781 0.094-6.463c0.069-1.563 0.331-2.406 0.55-2.969 0.288-0.744 0.638-1.281 1.194-1.838 0.563-0.563 1.094-0.906 1.838-1.2 0.563-0.219 1.412-0.481 2.969-0.55 1.681-0.075 2.188-0.094 6.463-0.094zM16 0c-4.344 0-4.887 0.019-6.594 0.094-1.7 0.075-2.869 0.35-3.881 0.744-1.056 0.412-1.95 0.956-2.837 1.85-0.894 0.888-1.438 1.781-1.85 2.831-0.394 1.019-0.669 2.181-0.744 3.881-0.075 1.713-0.094 2.256-0.094 6.6s0.019 4.887 0.094 6.594c0.075 1.7 0.35 2.869 0.744 3.881 0.413 1.056 0.956 1.95 1.85 2.837 0.887 0.887 1.781 1.438 2.831 1.844 1.019 0.394 2.181 0.669 3.881 0.744 1.706 0.075 2.25 0.094 6.594 0.094s4.888-0.019 6.594-0.094c1.7-0.075 2.869-0.35 3.881-0.744 1.050-0.406 1.944-0.956 2.831-1.844s1.438-1.781 1.844-2.831c0.394-1.019 0.669-2.181 0.744-3.881 0.075-1.706 0.094-2.25 0.094-6.594s-0.019-4.887-0.094-6.594c-0.075-1.7-0.35-2.869-0.744-3.881-0.394-1.063-0.938-1.956-1.831-2.844-0.887-0.887-1.781-1.438-2.831-1.844-1.019-0.394-2.181-0.669-3.881-0.744-1.712-0.081-2.256-0.1-6.6-0.1v0z"></path>
+                        <path fill="url(#gradient)" d="M16 7.781c-4.537 0-8.219 3.681-8.219 8.219s3.681 8.219 8.219 8.219 8.219-3.681 8.219-8.219c0-4.537-3.681-8.219-8.219-8.219zM16 21.331c-2.944 0-5.331-2.387-5.331-5.331s2.387-5.331 5.331-5.331c2.944 0 5.331 2.387 5.331 5.331s-2.387 5.331-5.331 5.331z"></path>
+                        <path fill="url(#gradient)" d="M26.462 7.456c0 1.060-0.859 1.919-1.919 1.919s-1.919-0.859-1.919-1.919c0-1.060 0.859-1.919 1.919-1.919s1.919 0.859 1.919 1.919z"></path>
+                      </svg></a>
+                </li>
+                <li class="contact__item">
+                    <a href="https://t.me/msadlii25" class="contact__link">
+                      <svg class="contact__telegram" viewBox="0 0 32 32" >
+                        <path d="M16 0c-8.838 0-16 7.162-16 16s7.162 16 16 16 16-7.163 16-16-7.163-16-16-16zM23.863 10.969l-2.625 12.369c-0.181 0.881-0.712 1.087-1.45 0.681l-4-2.956-1.919 1.869c-0.225 0.219-0.4 0.4-0.8 0.4-0.519 0-0.431-0.194-0.606-0.688l-1.363-4.475-3.956-1.231c-0.856-0.262-0.862-0.85 0.194-1.269l15.412-5.95c0.7-0.319 1.381 0.169 1.113 1.25z"></path>
+                      </svg>
+                      </a>
+                </li>
+            </ul>
+            </div>
+            <p class="contact__or">OR</p>
+            <div class="contact__details">
+                <p class="contact__desc"></p>
+                <form action="https://formspree.io/f/xjyrpbok" method="post" id="form" class="contact__form">
+                    <label>Name
+                        <input placeholder="Enter your name" required type="text">
+                    </label>
+                    <label>Email address
+                        <input placeholder="Enter your email" required type="email">
+                    </label>
+                    <label>Message
+                        <textarea placeholder="Describe your situation" name="" id=""></textarea>
+                    </label>
+                    <button class="contact__button" type="submit">Submit </button>
+                </form>
+            </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+.modal {
+  width: 1200px;
+  height: 700px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 40px;
+  color: #000;
+  position: relative;
+
+  &__title {
+    text-align: center;
+    font-size: 50px;
+    text-transform: uppercase;
+    animation: glitch 2s infinite;
+  }
+
+  &__btn {
+    position: absolute;
+    top: 15px;
+    right: 40px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    transition: all 250ms cubic-bezier(0.075, 0.82, 0.165, 1);
+    &:hover{
+      outline: 1px solid black;
+    }
+  }
+
+  &__cross {
+    width: 30px;
+    height: 30px;
+    fill: #000;
+  }
+
+  &__more {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+    @media screen and (min-width: 768px) {
+      flex-direction: row;
+    }
+  }
+
+  &__text {
+    width: 100%;
+    max-width: 500px;
+    font-size: 18px;
+    text-align: center;
+    font-family: "Roboto";
+  }
+
+  &__list {
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  &__icon {
+    width: 40px;
+    height: 40px;
+    fill: #000;
+  }
+}
+
+video {
+  width: 100%;
+  max-width: 525px;
+  height: auto;
+  border: 2px solid lightgray;
+  border-radius: 10px;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 0 0 10px #8a7dff;
+  }
+  20% {
+    text-shadow:
+      -2px 0 red,
+      2px 0 blue;
+  }
+  40% {
+    text-shadow: 2px 2px #8a7dff;
+  }
+  60% {
+    text-shadow: -2px -2px purple;
+  }
+  80% {
+    text-shadow: 2px 0 cyan;
+  }
+  100% {
+    text-shadow: 0 0 10px #8a7dff;
+  }
+}
+
+@media (max-width: 1024px) {
+  .modal {
+    width: 90%;
+    height: auto;
+    padding: 30px;
+  }
+
+  .modal__title {
+    font-size: 40px;
+  }
+
+  .modal__more {
+    gap: 20px;
+  }
+
+  .modal__text {
+    font-size: 16px;
+  }
+
+  .modal__icon {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .modal__title {
+    font-size: 32px;
+  }
+
+  .modal__more {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .modal__text {
+    text-align: center;
+  }
+
+  .modal__icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .modal {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .modal__title {
+    font-size: 28px;
+  }
+
+  .modal__text {
+    font-size: 14px;
+  }
+
+  .modal__btn {
+    top: 10px;
+    right: 15px;
+  }
+}
